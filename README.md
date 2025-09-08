@@ -1,8 +1,32 @@
 # 👋 Hi, I’m 승식!
 
-🎮 **Game Graphics Programmer** | Unity & Unreal Engine Developer  
+🎮 **Game Graphics Programmer** | Unity  
 I create immersive game experiences by combining **graphics technology** with **gameplay design**.  
 From **particle systems** to **procedural animation** and **VR rendering**, I enjoy diving deep into technical challenges and turning them into engaging player experiences.  
+
+✨ *I love building games with simple rules but deep immersion, blending technical depth with creative fun.*  
+
+## 🚀 Featured Projects
+
+- [🌸 Flower](https://github.com/UnityPersonal/Flower)  
+  Procedural animation & grass tessellation rendering inspired by *Flower*.  
+  Implemented rope-based petal simulation and interactive data saving.
+
+- [🐔 Chicken ChaCha](https://github.com/Kyungil-Study/ChickenChaCha)  
+  Multiplayer board game replica using **Photon Fusion2** & **Firebase**.  
+  Added chat features to enhance communication & social interaction.
+
+- [🎭 Clair Obscur](https://github.com/UnityPersonal/ClairObscur)  
+  Replica of *Claire Obscur: 33*’s turn-based + rhythm-reaction combat system.  
+  Built with **Unity Timeline**, **DOTween**, and custom battle system architecture.
+
+- [⚔️ DungeonRun](https://github.com/UnityPersonal/DungeonRun)  
+  Pixel-art top-down runner where squads (Archer/Warrior/Mage) escape monsters.  
+  Focused on **squad AI behavior**, **enemy wave spawning** **combat feedback**, and **hit effects**.
+
+- [🧛 Vampire Survival 3D](https://github.com/UnityPersonal/VampireSurvival3D)  
+  3D survival action prototype inspired by *Vampire Survivors*.  
+  Implemented **skill system**, **enemy wave spawning**, and **performance profiling**.
 
 ---
 
@@ -35,4 +59,4 @@ From **particle systems** to **procedural animation** and **VR rendering**, I en
 
 ---
 
-✨ *I love building games with simple rules but deep immersion, blending technical depth with creative fun.*  
+
