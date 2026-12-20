@@ -6,4 +6,4 @@
 
 ### 👉 [GameBlog 바로가기](https://agagtmdtlr.github.io/SlopBlog/)
 
-[![GameBlog](https://img.shields.io/badge/GameBlog-바로가기-6c5ce7?style=for-the-badge&logo=github)](https://agagtmdtlr.github.io/SlopBlog/)
+[![GameBlog](https://img.shields.io/badge/GameBlog-바로가기-6c5ce7?style=for-the-badge&logo=github)](https://github.com/agagtmdtlr/SlopBlog)
